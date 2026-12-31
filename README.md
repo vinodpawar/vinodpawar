@@ -1,6 +1,6 @@
 ## Hi, I am Vinod Pawar 👋
 
-`>_ `**Technology enthusiast, curious always**
+`**Technology enthusiast, curious always**
 
 ## About me 
 
